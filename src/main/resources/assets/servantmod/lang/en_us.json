@@ -1,0 +1,10 @@
+{
+  "itemGroup.servantmod": "Personal Servant",
+  "item.servantmod.servant_controller": "Servant Controller",
+  "item.servantmod.servant_contract": "Servant Contract",
+  "entity.servantmod.servant": "Servant",
+  "container.servantmod.servant_inventory": "Servant Inventory",
+  "gui.servantmod.controller.title": "Servant Controller",
+  "tooltip.servantmod.servant_controller": "Right-click to open the Servant Controller GUI. Shift+Right-click a block to set it as a target/chest.",
+  "tooltip.servantmod.servant_contract": "Right-click on a block to summon a personal Servant."
+}

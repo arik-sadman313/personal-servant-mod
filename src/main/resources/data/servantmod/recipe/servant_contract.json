@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "PEP",
+    " I "
+  ],
+  "key": {
+    "F": { "item": "minecraft:feather" },
+    "P": { "item": "minecraft:paper" },
+    "E": { "item": "minecraft:emerald" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": {
+    "id": "servantmod:servant_contract",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GLG",
+    "RCR",
+    "III"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "L": { "item": "minecraft:lapis_lazuli" },
+    "R": { "item": "minecraft:redstone" },
+    "C": { "item": "minecraft:compass" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": {
+    "id": "servantmod:servant_controller",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+# Gradle & NeoForge ModDev caches / outputs
+.gradle/
+build/
+run/
+bin/
+out/
+
+# IDE & OS metadata
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.directory
+.DS_Store
+
+# Logs & crash reports
+*.log
+hs_err_pid*.log
+replay_pid*.log
+crash-reports/
